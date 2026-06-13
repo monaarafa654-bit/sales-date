@@ -1,1 +1,30 @@
-# sales-date
+PROGECT NAME: SALES COMPANY
+---------------------------
+TOOLS:
+1-EXCEL
+2-POWER QUERY
+3-POWER PI
+---------------------------
+MEASURES:
+1-TOTAL SALES
+2-AVG SALES
+3-COUNT EMP
+4-COUNT PROD
+
+PIVOT TABLES
+         CARDS:
+           
+        1- TOTAL PER REGION
+        2- TOTAL PER MONTH
+        3- TOTAL PER PRODUCT
+      
+           1-MONTH
+           2-REGION
+----------------------------
+INSIGHT
+HIGH REGION BY TOTAL SALES(FEB)
+LOW MONTH BY TOTAL SALES (MAN)
+
+HIGH PROD BY TOTAL SALES (TABLET)
+LOW PROD BY TOTAL SALES (KEYBORD)
+
